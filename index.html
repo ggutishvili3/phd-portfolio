@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gvantsa Gutishvili research</title>
+<meta name="claude:search" content="A personal research portfolio for a computational biophysicist. Visitors browse published projects, each shown in the colour palette of its own simulation figures, ongoing work, simulation movies, methods and publications. It looks like a clean scientific poster with colourful project cards on white. Also known as an academic homepage or projects page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15131f);--ink:light-dark(#1e1b2e,#f1eff8);--soft:light-dark(#5b5870,#bdb9cf);--line:light-dark(#ebe8f2,#2d2a3d);--card:light-dark(#ffffff,#1d1a2a);--deep:#1e1b2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h3{font-family:"Nunito Sans",system-ui,sans-serif;font-weight:800}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:8px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:68ch;margin:0 0 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep)}
+nav .wrap{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding:12px max(5vw,16px)}
+nav b{font-family:Outfit,sans-serif;font-weight:600;color:#fff;margin-right:auto;font-size:20px}
+nav a{color:#d9d4ef;text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+.rainbow{display:flex;height:6px}.rainbow i{flex:1}
+header{background:var(--deep);color:#f1eff8}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+header h1{font-size:clamp(40px,5.5vw,58px);color:#fff}
+header p{max-width:52ch;font-size:18px;color:#d9d4ef}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:var(--deep);font-weight:700;text-decoration:none}
+.links a.alt{background:transparent;color:#fff;border:1.5px solid #8c85b0}
+.links a:focus-visible{outline:3px solid #FF85C1;outline-offset:2px}
+.mail{margin-top:14px;font-size:15px;color:#b8b2d6}
+header svg{width:100%;height:auto;display:block}
+@media(max-width:820px){header .wrap{grid-template-columns:minmax(0,1fr)}header svg{max-width:560px;margin:0 auto}}
+</style>
+<nav><div class="wrap"><b>Gvantsa Gutishvili</b><a href="#work">Projects</a><a href="#ongoing">Ongoing</a><a href="#methods">Methods</a><a href="#pubs">Publications</a><a href="#contact">Contact</a></div></nav>
+<div class="rainbow" id="rainbow" aria-hidden="true"></div>
+<header class="band"><div class="wrap">
+<div>
+<h1>Gvantsa Gutishvili</h1>
+<p>Physics Ph.D. candidate at Georgia Tech doing research in computational biophysics and molecular dynamics. I build models of bacterial membranes, proteins, peptides and mineral surfaces, and learn kinetic models from the simulations.</p>
+<div class="links">
+<a href="https://scholar.google.com/citations?user=-WXmxfwAAAAJ&hl=en">Google Scholar</a>
+<a class="alt" href="https://www.linkedin.com/in/gvantsagutishvili">LinkedIn</a>
+<a class="alt" href="#pubs">Publications</a>
+</div>
+<div class="mail">ggutishvili3@gatech.edu · Atlanta, GA · Ph.D. expected December 2027</div>
+</div>
+<svg viewBox="0 0 600 420" role="img" aria-label="Illustration of a bacterial outer membrane with sugar chains above it, and a short peptide resting on a clay surface">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ecebf6"/></linearGradient>
+<linearGradient id="clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8f7e7"/><stop offset="1" stop-color="#93E9BE"/></linearGradient>
+<clipPath id="cl"><rect width="600" height="420" rx="22"/></clipPath>
+</defs>
+<rect width="600" height="420" rx="22" fill="url(#sky)"/>
+<g clip-path="url(#cl)"><g id="mem"></g><g id="pep"></g></g>
+<text x="24" y="34" fill="#1e1b2e" font-family="Nunito Sans,sans-serif" font-size="15" font-weight="800">Bacterial outer membrane</text>
+<text x="24" y="54" fill="#1e1b2e" font-family="Nunito Sans,sans-serif" font-size="13">O-antigens (blue), core sugars (gold), lipid A (grey)</text>
+<text x="388" y="402" fill="#1f5a3d" font-family="Nunito Sans,sans-serif" font-size="14">peptide on a clay surface</text>
+</svg>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;grid-auto-flow:dense}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card.wide{grid-column:1/-1}
+.strip{display:flex;height:12px}.strip i{flex:1}
+.cb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--soft)}
+.card .role{color:var(--ink)}
+.card .role b{color:var(--k)}
+.meta{font-size:14px;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--t) 30%,var(--card));color:var(--ink);margin:0 6px 4px 0}
+.card a.go{margin-top:auto;font-weight:800;text-decoration:none;color:var(--k)}
+.card a.go:hover{text-decoration:underline}
+.acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.acts a.go{margin-top:0}
+.card a.pdf{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--k);color:var(--k);font-weight:800;font-size:15px;text-decoration:none}
+.card a.pdf:hover{background:color-mix(in srgb,var(--t) 25%,transparent)}
+:root[data-theme=dark] .card a.go,:root[data-theme=dark] .card .role b,:root[data-theme=dark] .card a.pdf{color:var(--t);border-color:var(--t)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card a.go,:root:not([data-theme=light]) .card .role b,:root:not([data-theme=light]) .card a.pdf{color:var(--t);border-color:var(--t)}}
+.movies{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),460px));gap:12px;margin:4px 0}
+.movies figure{margin:0}
+.movies video{width:100%;display:block;border-radius:12px;background:#000;aspect-ratio:16/10;object-fit:contain}
+.movies figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+</style>
+<section class="band" id="work"><div class="wrap">
+<h2>Published projects</h2>
+<p class="lede">Each project is shown in the colours of its own simulation figures. My part in every one of them is the molecular dynamics.</p>
+<div class="grid" id="done"></div>
+</div></section>
+
+<style>
+#ongoing{background:light-dark(#f6f5fb,#1a1826)}
+.og{display:grid;gap:10px}
+.og div{display:grid;grid-template-columns:8px minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:6px 20px;align-items:center;padding:16px 20px 16px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.og s{align-self:stretch;display:flex;flex-direction:column;text-decoration:none}.og s i{flex:1}
+.og h3{font-size:18px}
+.og p{margin:0;color:var(--soft)}
+.og span{font-size:13px;font-weight:800;color:#1e1b2e;background:var(--t);border-radius:999px;padding:4px 12px;white-space:nowrap}
+@media(max-width:700px){.og div{grid-template-columns:8px minmax(0,1fr)}.og div>*:not(s){grid-column:2}.og span{justify-self:start}}
+</style>
+<section class="band" id="ongoing"><div class="wrap">
+<h2>Ongoing work</h2>
+<p class="lede">Current projects, each with its own palette, shown at title level until results are published.</p>
+<div class="og" id="now"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
+.steps div{border-top:6px solid var(--t);padding-top:14px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+.tools{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px}
+.tools span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+</style>
+<section class="band" id="methods"><div class="wrap">
+<h2>Methods</h2>
+<p class="lede">How I go from a biological question to a validated model.</p>
+<div class="steps" id="meth"></div>
+<div class="tools" id="tools"></div>
+</div></section>
+
+<style>
+#pubs{background:light-dark(#f6f5fb,#1a1826);border-top:1px solid var(--line)}
+#pubs h3{font-size:18px;margin:28px 0 10px;color:var(--soft)}
+#pubs ol{margin:0;padding-left:1.3em;display:grid;gap:12px}
+#pubs li{max-width:90ch}
+#pubs li b{font-weight:800}
+#pubs a{color:light-dark(#4b3fb0,#b8adff)}
+</style>
+<section class="band" id="pubs"><div class="wrap">
+<h2>Publications</h2>
+<h3>Peer-reviewed articles</h3><ol id="pr"></ol>
+<h3>Preprints</h3><ol id="pp"></ol>
+<h3>Talks and posters</h3>
+<p>Biophysical Society Annual Meetings (2023–2026), IPOLS (Atlanta, Trieste, Urbana), ACS (2026), SETCA (2026).</p>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#e6e2f5}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between}
+footer h2{color:#fff}
+footer a{color:#FF85C1;font-weight:700}
+footer p{margin:4px 0}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+<div><h2>Get in touch</h2></div>
+<div><p>ggutishvili3@gatech.edu</p><p><a href="https://www.linkedin.com/in/gvantsagutishvili">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=-WXmxfwAAAAJ&hl=en">Google Scholar</a></p></div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Palettes. t = main colour, k = deep colour used for text and links */
+const P={
+ martini:{c:['#8f9fd8','#e3c25e','#b3a9b0','#d79bcb','#8fd9a8','#d9c98f'],t:'#8f9fd8',k:'#3e4f9e'},
+ review:{c:['#7fb0cc','#e08aa0','#c65f78','#c9b44a','#3c5a78'],t:'#7fb0cc',k:'#3c5a78'},
+ sam:{c:['#12d0d0','#0c5454','#ece586','#fc9c54','#2484cc'],t:'#12d0d0',k:'#0c5454'},
+ sans:{c:['#3f9e52','#849ce4','#cc843c','#cc6c3c'],t:'#7cc68a',k:'#2c7a3d'},
+ sun:{c:['#3c6cb4','#9ccce4','#fc8424','#fcb484'],t:'#9ccce4',k:'#2f5a9e'},
+ omv:{c:['#8ea3d6','#ccb484','#c86f6f','#6f74c8','#b4d36a'],t:'#8ea3d6',k:'#4a5a9a'},
+ laponite:{c:['#CC66FF','#FF8C69','#93E9BE','#00BFFF','#FF85C1'],t:'#FF85C1',k:'#a03ad6'},
+ luis:{c:['#76B57C','#324E9A','#872C3F','#85BAF7','#A7702D'],t:'#85BAF7',k:'#324E9A'},
+ hap:{c:['#2a9d8f','#e9c46a','#f4a261','#e76f51','#264653'],t:'#e9c46a',k:'#1f6f66'},
+ ff:{c:['#5aa9e6','#7fc8f8','#f9dc5c','#ff8c42','#3d405b'],t:'#7fc8f8',k:'#2c5f8a'},
+ ml:{c:['#6a4c93','#1982c4','#8ac926','#ffca3a','#ff595e'],t:'#c3b1e1',k:'#6a4c93'},
+ scap:{c:['#0f4c5c','#5f8f9a','#fb8b24','#e36414','#9a031e'],t:'#fbb26a',k:'#0f4c5c'}
+};
+const seg=c=>c.map(x=>`<i style="background:${x}"></i>`).join('');
+const vars=p=>`--t:${p.t};--k:${p.k}`;
+document.getElementById('rainbow').innerHTML=seg(['martini','review','sam','sans','sun','omv','laponite','luis','hap','ff','ml','scap'].map(k=>P[k].c[0]));
+
+/* Movies: drop the files into a "movies" folder next to this page. A player shows up only once its file is there. */
+const done=[
+ {p:'martini',t:"A transferable Martini 3 force field for lipopolysaccharides",tags:["Coarse-grained MD","Force fields"],role:"<b>First author.</b> Built and validated the parameterization workflow and all simulations.",d:"Coarse-grained models of five bacterial lipopolysaccharides assembled from 57 disaccharide building blocks, checked against all-atom outer membranes.",m:"J. Phys. Chem. B, 2026",u:"https://doi.org/10.1021/acs.jpcb.6c00050",pdf:"papers/Gutishvili_2026_JPCB_Martini3_LPS.pdf",mv:[]},
+ {p:'sun',t:"Tuning outer membrane fluidity and mechanics",tags:["All-atom MD","Membranes"],role:"<b>Equal-contribution author.</b> Ran and analysed the all-atom simulations of wild-type and core-truncated LPS membranes.",d:"Simulations showed that truncating the LPS core removes hydrogen bonds and cation bridges, loosens hexagonal packing and speeds up neighbour exchange.",m:"bioRxiv preprint, 2026",u:"https://doi.org/10.64898/2026.09.17.752130",pdf:"papers/Sun_2026_bioRxiv_OM_fluidity.pdf",
+  mv:[{f:"movies/sun_wt_network.mp4",c:"Interaction network between LPS molecules, wild type (Movie S5)"},{f:"movies/sun_waaF_network.mp4",c:"Same network after core truncation, ΔwaaF (Movie S7)"}],cr:"Movies: Sun, Gutishvili, He et al., bioRxiv 2026, CC-BY 4.0"},
+ {p:'sam',t:"How darobactin A blocks the mitochondrial SAM complex",tags:["All-atom MD","MDFF","Cryo-EM"],role:"<b>MD and MDFF.</b> 60 µs of simulations of the Sam50 lateral gate, and flexible fitting to place darobactin A in the cryo-EM map.",d:"With Susan K. Buchanan's lab at the NIH. Simulations captured a zipped, closed lateral gate and membrane thinning next to it.",m:"Nature Communications, 2025",u:"https://doi.org/10.1038/s41467-025-66417-0",pdf:"papers/Diederichs_2025_NatCommun_SAM_darobactin.pdf",
+  mv:[{f:"movies/sam50_gate.mp4",c:"Sam50 lateral gate zipping closed in MD (Supplementary Movie 2)"},{f:"movies/sam50_lipid.mp4",c:"A lipid lodging in the lateral gate (Supplementary Movie 3)"}],cr:"Movies: Diederichs et al., Nat. Commun. 2025, CC-BY 4.0"},
+ {p:'review',t:"Illuminating the Gram-negative outer membrane",tags:["Review"],role:"<b>First author.</b> Wrote the review and made its simulation renderings.",d:"What molecular dynamics has revealed about the bacterial outer membrane, its proteins, transport and β-barrel insertion.",m:"Curr. Opin. Struct. Biol., 2024",u:"https://doi.org/10.1016/j.sbi.2024.102828",mv:[]},
+ {p:'sans',t:"Lipid-dependent oligomerization of a membrane protease",tags:["MDFF","SANS"],role:"<b>Molecular dynamics flexible fitting.</b> Fitted an AlphaFold2 model into the SANS density.",d:"The fitted model folds the protease's acidic loop against the membrane and matches the neutron scattering data better than the crystal structure.",m:"Biophysical Journal, 2024",u:"https://doi.org/10.1016/j.bpj.2024.05.029",mv:[]},
+ {p:'omv',t:"Antibodies, sugar chains and Salmonella",tags:["All-atom MD","Immunology"],role:"<b>All-atom MD.</b> Simulated porins in Salmonella outer membranes with 0, 1 or 6–11 O-antigen repeats.",d:"Long O-antigen chains hide the monomeric porin OmpA from antibodies, while the trimeric OmpD stays visible, within a vaccine study on outer-membrane vesicles.",m:"bioRxiv preprint, 2024",u:"https://doi.org/10.1101/2024.07.03.601871",pdf:"papers/Alshayea_2024_bioRxiv_Salmonella_OMV.pdf",mv:[]}
+];
+document.getElementById('done').innerHTML=done.map((x,i)=>{const p=P[x.p];return `<article class="card" id="c${i}" style="${vars(p)}"><div class="strip">${seg(p.c)}</div><div class="cb"><div>${x.tags.map((t,j)=>`<span class="tag" style="--t:${p.c[j%p.c.length]}">${esc(t)}</span>`).join('')}</div><h3>${esc(x.t)}</h3><p class="role">${x.role}</p><p>${esc(x.d)}</p>${x.mv.length?`<div class="movies">${x.mv.map(v=>`<figure><video muted loop playsinline controls preload="metadata"><source src="${esc(v.f)}" type="video/mp4"></video><figcaption>${esc(v.c)}</figcaption></figure>`).join('')}</div>`:''}<div class="meta">${esc(x.m)}${x.cr?`<span class="cr" hidden> · ${esc(x.cr)}</span>`:''}</div><div class="acts"><a class="go" href="${esc(x.u)}">Read the paper →</a>${x.pdf?`<a class="pdf" href="${esc(x.pdf)}">PDF</a>`:''}</div></div></article>`}).join('');
+/* show a player only when its movie file exists */
+document.querySelectorAll('.movies figure').forEach(fig=>{
+ const v=fig.querySelector('video'),s=v.querySelector('source'),card=fig.closest('.card');
+ const gone=()=>{const box=fig.parentNode;fig.remove();if(box&&!box.children.length)box.remove()};
+ s.addEventListener('error',gone);v.addEventListener('error',gone);
+ v.addEventListener('loadedmetadata',()=>{card.classList.add('wide');const cr=card.querySelector('.cr');if(cr)cr.hidden=false});
+});
+
+const now=[
+ ['laponite',"Peptides on clay surfaces","How clay surfaces capture and release short peptides in a prebiotic setting.","Co-first author"],
+ ['ff',"Force fields for clay–water interfaces","Which water and ion models best describe clay surfaces.","First author"],
+ ['hap',"Peptides on hydroxyapatite","How mineral surfaces shape an ancient phosphate-binding peptide motif.","First author"],
+ ['ml',"Machine-learning-guided sampling","Using learned state models to steer simulations toward rare conformations.","In design"],
+ ['luis',"P-loop protein designs","How designed P-loop proteins move and bind nucleotides.","In progress"],
+ ['scap',"Long P-loop proteins","How a longer protein context reshapes the P-loop.","In progress"]
+];
+document.getElementById('now').innerHTML=now.map(([k,t,g,s])=>`<div style="${vars(P[k])}"><s>${seg(P[k].c)}</s><h3>${esc(t)}</h3><p>${esc(g)}</p><span>${esc(s)}</span></div>`).join('');
+
+const meth=[
+ ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, with CHARMM-GUI and custom setups."],
+ ['laponite',"Parameterize","Develop and benchmark force fields (Martini 3, CHARMM, Amber; water and ion models) against reference data."],
+ ['sun',"Learn","Reduce and model the trajectories: tICA, clustering and Markov state models, checked with cross-validation."],
+ ['sam',"Connect","Compare simulations with cryo-EM and SANS data from experimental collaborators, including flexible fitting."]
+];
+document.getElementById('meth').innerHTML=meth.map(([k,t,d])=>`<div style="--t:${P[k].c[0]}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+document.getElementById('tools').innerHTML=["GROMACS","NAMD","CHARMM-GUI","Martini 3","VMD","Python","PyEMMA","MDTraj","scikit-learn","NumPy / pandas","C++","Bash","Slurm","HPC: NSC, LUNARC, UPPMAX, NCSA Delta, GT PACE"].map(t=>`<span>${esc(t)}</span>`).join('');
+
+const me='<b>Gutishvili, G.</b>';
+const pr=[
+ `${me}, Lynch, D. L., &amp; Gumbart, J. C. (2026). Martini 3 as a transferable force field for lipopolysaccharide parametrization. <i>J. Phys. Chem. B</i>, 130(12), 3369–3383. <a href="https://doi.org/10.1021/acs.jpcb.6c00050">DOI</a>`,
+ `${me}, Yang, L., &amp; Gumbart, J. C. (2024). Seeing is believing: Illuminating the Gram-negative outer membrane with molecular dynamics simulations. <i>Curr. Opin. Struct. Biol.</i>, 87, 102828. <a href="https://doi.org/10.1016/j.sbi.2024.102828">DOI</a>`,
+ `Diederichs, K. A., Botos, I., Hayashi, S., ${me}, et al. (2025). The dynamic lateral gate of the mitochondrial β-barrel biogenesis machinery is blocked by darobactin A. <i>Nature Communications</i>, 16, 11349. <a href="https://doi.org/10.1038/s41467-025-66417-0">DOI</a>`,
+ `Thomas, G. M., …, ${me}, Gumbart, J. C., Urban, V. S., &amp; Lieberman, R. L. (2024). SANS reveals lipid-dependent oligomerization of an intramembrane aspartyl protease from <i>H. volcanii</i>. <i>Biophysical Journal</i>, 123(13), 1846–1856. <a href="https://doi.org/10.1016/j.bpj.2024.05.029">DOI</a>`
+];
+const pp=[
+ `Sun, J., ${me}*, He, Y.*, et al. (2026). Independent tuning of outer membrane fluidity and mechanics in Gram-negative bacteria. <i>bioRxiv</i>. <a href="https://doi.org/10.64898/2026.09.17.752130">DOI</a> <span style="color:var(--soft)">*equal contribution</span>`,
+ `Alshayea, A., …, ${me}, et al. (2024). Wild-type and single-O-antigen repeat outer-membrane vesicles induce equivalent protection against homologous and heterologous <i>Salmonella</i> challenge. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2024.07.03.601871">DOI</a>`
+];
+document.getElementById('pr').innerHTML=pr.map(x=>`<li>${x}</li>`).join('');
+document.getElementById('pp').innerHTML=pp.map(x=>`<li>${x}</li>`).join('');
+
+/* hero illustration: membrane in the Martini 3 paper colours, peptide on clay in the clay-project colours */
+const NS='http://www.w3.org/2000/svg';
+const mk=(tag,a,p)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const mem=document.getElementById('mem'),top=200,bot=270;
+mk('rect',{x:0,y:top+18,width:600,height:bot-top-36,fill:'#b3a9b0',opacity:.18},mem);
+for(let i=0;i<15;i++){
+ const x=22+i*40;
+ mk('line',{x1:x+6,y1:bot-14,x2:x+4,y2:bot-46,stroke:'#9c919a','stroke-width':4,'stroke-linecap':'round'},mem);
+ mk('line',{x1:x+14,y1:bot-14,x2:x+16,y2:bot-46,stroke:'#9c919a','stroke-width':4,'stroke-linecap':'round'},mem);
+ mk('circle',{cx:x+10,cy:bot-8,r:9,fill:'#7e7480'},mem);
+ mk('line',{x1:x+5,y1:top+22,x2:x+5,y2:top+54,stroke:'#9c919a','stroke-width':4,'stroke-linecap':'round'},mem);
+ mk('line',{x1:x+15,y1:top+22,x2:x+15,y2:top+54,stroke:'#9c919a','stroke-width':4,'stroke-linecap':'round'},mem);
+ mk('rect',{x:x,y:top+6,width:20,height:14,rx:5,fill:'#e3c25e'},mem);
+ const len=4+(i*7)%6;let px=x+10,py=top+4;
+ for(let k=0;k<len;k++){
+  const nx=px+Math.sin(i*1.3+k*.9)*7,ny=py-15;
+  mk('line',{x1:px,y1:py,x2:nx,y2:ny,stroke:'#7d8cc9','stroke-width':2,opacity:.7},mem);
+  mk('circle',{cx:nx,cy:ny,r:5.5,fill:k%3==2?'#b3bdf0':'#8f9fd8'},mem);
+  px=nx;py=ny;
+ }
+}
+const pep=document.getElementById('pep');
+mk('path',{d:'M300 330 L600 318 L600 420 L300 420 Z',fill:'url(#clay)'},pep);
+mk('path',{d:'M300 330 L600 318 L600 326 L300 338 Z',fill:'#f1fff8'},pep);
+for(let r=0;r<3;r++)for(let c=0;c<11;c++)mk('circle',{cx:318+c*27+(r%2)*13,cy:350+r*18-c*.4,r:4,fill:r%2?'#4fb889':'#ffffff'},pep);
+const pts=[[340,322],[362,310],[386,316],[408,304],[432,312],[456,300],[478,308],[500,298]];
+mk('ellipse',{cx:420,cy:327,rx:92,ry:5,fill:'#000',opacity:.12},pep);
+mk('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#e7b4f5','stroke-width':3},pep);
+const pc=['#CC66FF','#FF85C1','#FF8C69','#CC66FF','#FF85C1','#00BFFF','#FF8C69','#CC66FF'];
+pts.forEach(([x,y],k)=>mk('circle',{cx:x,cy:y,r:9,fill:pc[k],stroke:'#fff','stroke-width':1.5},pep));
+}
+</script>
+</body>
+</html>
