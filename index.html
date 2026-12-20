@@ -75,7 +75,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 <header class="hero"><div class="wrap hero-layout">
 <div class="hero-copy">
 <p class="hero-kicker">Ph.D. research · Georgia Tech</p>
-<h1><span>Molecular dynamics across</span><span>membranes, proteins &amp; minerals</span></h1>
+<h1><span>Molecular dynamics simulations</span><span>across membranes, proteins &amp; minerals</span></h1>
 <p>Exploring how molecules organize, interact, and move across biological membranes, and how they interact with mineral surfaces.</p>
 <div class="hero-links">
 <a href="https://scholar.google.com/citations?user=-WXmxfwAAAAJ&hl=en">Google Scholar</a>
@@ -119,10 +119,13 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .movies figure{margin:0}
 .movies video{width:100%;display:block;border-radius:12px;background:#000;aspect-ratio:16/10;object-fit:contain}
 .movies figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.project-visuals.has-movie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.project-visuals.has-movie .movies{grid-template-columns:minmax(0,1fr);margin:8px 0 0}
 .project-media{margin:8px 0 0;background:#fff;border-radius:14px;overflow:hidden}
 .project-media img{width:100%;max-height:420px;display:block;object-fit:contain;background:#fff}
 .project-media figcaption{padding:9px 12px;font-size:12px;line-height:1.45;color:#1e1b2e;background:#f8f8fb}
 .project-media a{color:#3e4f9e;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:760px){.project-visuals.has-movie{grid-template-columns:1fr}}
 </style>
 <section class="band" id="work"><div class="wrap">
 <h2>Published projects</h2>
@@ -218,7 +221,7 @@ const done=[
  {id:'sans',p:'sans',t:"Lipid-dependent oligomerization of a membrane protease",tags:["MDFF","SANS"],role:"<b>Molecular dynamics flexible fitting.</b> Fitted an AlphaFold2 model into the SANS density.",d:"The fitted model folds the protease's acidic loop against the membrane and matches the neutron scattering data better than the crystal structure.",image:"images/project-sans.webp",alt:"Multiple molecular models fitted into the SANS density mesh.", credit:"Made by Gvantsa Gutishvili.",m:"Biophysical Journal, 2024",u:"https://doi.org/10.1016/j.bpj.2024.05.029",mv:[]},
  {id:'omv',p:'omv',t:"Antibodies, sugar chains and Salmonella",tags:["All-atom MD","Immunology"],role:"<b>All-atom MD.</b> Simulated porins in Salmonella outer membranes with 0, 1 or 6–11 O-antigen repeats.",d:"Long O-antigen chains hide the monomeric porin OmpA from antibodies, while the trimeric OmpD stays visible, within a vaccine study on outer-membrane vesicles.",image:"images/project-omv.webp",alt:"Molecular dynamics renderings of Salmonella outer-membrane vesicle porins within O-antigen.",credit:"Adapted from Fig. 1C–D of Alshayea et al., bioRxiv (2024), CC BY-NC 4.0.",m:"bioRxiv preprint, 2024",u:"https://doi.org/10.1101/2024.07.03.601871",pdf:"papers/Alshayea_2024_bioRxiv_Salmonella_OMV.pdf",mv:[{f:"movies/ompd-lateral.mp4",c:"OmpD lateral dynamics in the membrane"}]}
 ];
-document.getElementById('done').innerHTML=done.map(x=>{const p=P[x.p];return `<article class="card" id="project-${esc(x.id)}" style="${vars(p)}"><div class="cb"><div>${x.tags.map((t,j)=>`<span class="tag" style="--t:${p.c[j%p.c.length]}">${esc(t)}</span>`).join('')}</div><h3>${esc(x.t)}</h3><p class="role">${x.role}</p><p>${esc(x.d)}</p>${x.image?`<figure class="project-media"><img src="${esc(x.image)}" alt="${esc(x.alt)}" loading="lazy"><figcaption><a href="${esc(x.u)}">Figure credit: ${esc(x.credit)}</a></figcaption></figure>`:''}${x.mv.length?`<div class="movies">${x.mv.map(v=>`<figure><video muted loop playsinline controls preload="metadata"><source src="${esc(v.f)}" type="video/mp4"></video><figcaption>${esc(v.c)}</figcaption></figure>`).join('')}</div>`:''}<div class="meta">${esc(x.m)}${x.cr?`<span class="cr" hidden> · ${esc(x.cr)}</span>`:''}</div><div class="acts"><a class="go" href="${esc(x.u)}">Read the paper →</a>${x.pdf?`<a class="pdf" href="${esc(x.pdf)}">PDF</a>`:''}</div></div></article>`}).join('');
+document.getElementById('done').innerHTML=done.map(x=>{const p=P[x.p];return `<article class="card" id="project-${esc(x.id)}" style="${vars(p)}"><div class="cb"><div>${x.tags.map((t,j)=>`<span class="tag" style="--t:${p.c[j%p.c.length]}">${esc(t)}</span>`).join('')}</div><h3>${esc(x.t)}</h3><p class="role">${x.role}</p><p>${esc(x.d)}</p><div class="project-visuals${x.image&&x.mv.length?' has-movie':''}">${x.image?`<figure class="project-media"><img src="${esc(x.image)}" alt="${esc(x.alt)}" loading="lazy"><figcaption><a href="${esc(x.u)}">Figure credit: ${esc(x.credit)}</a></figcaption></figure>`:''}${x.mv.length?`<div class="movies">${x.mv.map(v=>`<figure><video muted loop playsinline controls preload="metadata"><source src="${esc(v.f)}" type="video/mp4"></video><figcaption>${esc(v.c)}</figcaption></figure>`).join('')}</div>`:''}</div><div class="meta">${esc(x.m)}${x.cr?`<span class="cr" hidden> · ${esc(x.cr)}</span>`:''}</div><div class="acts"><a class="go" href="${esc(x.u)}">Read the paper →</a>${x.pdf?`<a class="pdf" href="${esc(x.pdf)}">PDF</a>`:''}</div></div></article>`}).join('');
 /* show a player only when its movie file exists */
 document.querySelectorAll('.movies figure').forEach(fig=>{
  const v=fig.querySelector('video'),s=v.querySelector('source'),card=fig.closest('.card');
