@@ -38,7 +38,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .hero h1{font-size:clamp(36px,4.2vw,58px);color:#fff;max-width:24ch;margin:0 auto}
 .hero-copy>p{max-width:68ch;font-size:18px;color:#d9d4ef;margin:18px auto 0}
 .project-index{display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.project-tile{min-height:200px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-radius:22px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.project-tile{min-height:158px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:6px;padding:9px 12px;border-radius:18px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
 .project-tile:nth-child(2){background:#eaf4fb}
 .project-tile:nth-child(3){background:#e4f8f6}
 .project-tile:nth-child(4){background:#f0effb}
@@ -47,22 +47,25 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .project-tile:nth-child(7){background:#edf3fd}
 .project-tile:hover{transform:translateY(-5px);box-shadow:0 12px 26px #09071455}
 .project-tile:focus-visible{outline:3px solid #ff85c1;outline-offset:4px}
-.project-tile svg{width:min(100%,210px);height:112px;overflow:hidden}
-.project-tile .tile-image{width:min(100%,210px);height:112px;object-fit:contain;border-radius:12px;background:transparent}
+.project-tile svg{width:min(100%,250px);height:96px;overflow:hidden}
+.project-tile .tile-image{width:min(100%,250px);height:96px;object-fit:contain;border-radius:8px;background:transparent}
 .project-tile span{font-size:clamp(13px,1vw,17px);font-weight:800;line-height:1.2}
 .project-tile small{display:block;width:max-content;max-width:100%;margin:7px auto 0;padding:3px 8px;border-radius:999px;background:#1e1b2e;color:#fff;font-size:11px;font-weight:800;line-height:1.25}
 .project-tile small.second-author{background:#2f5a9e}
 .project-tile small.md-role{background:#0c5454}
 .project-tile small.omv-role{background:#4a5a9a}
 .project-tile small.project-stage{background:#872c3f}
+.project-tile small.published{background:#1e1b2e}
+.project-tile small.preprint{background:#6a4c93}
+.project-tile small.preparation{background:#872c3f}
 .hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .hero-links a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;background:#fff;color:#1e1b2e;font-weight:800;text-decoration:none}
 .hero-links a.alt{background:transparent;color:#fff;border:1.5px solid #8c85b0}
 .hero-links a:focus-visible{outline:3px solid #ff85c1;outline-offset:3px}
 .hero-contact{margin-top:14px;font-size:14px;color:#b8b2d6}
-@media(max-width:1250px){.project-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.project-tile{min-height:195px}.project-tile svg,.project-tile .tile-image{height:108px}.project-tile span{font-size:15px}}
-@media(max-width:760px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr))}.project-tile{min-height:190px;padding-inline:10px}}
-@media(max-width:480px){.hero h1{font-size:clamp(30px,9vw,36px)}.hero-copy>p{font-size:16px}.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.project-tile{min-height:176px}.project-tile svg,.project-tile .tile-image{height:82px}.project-tile span{font-size:13px}.project-tile small{font-size:10px}}
+@media(max-width:1250px){.project-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.project-tile{min-height:154px}.project-tile svg,.project-tile .tile-image{height:96px}.project-tile span{font-size:15px}}
+@media(max-width:760px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr))}.project-tile{min-height:150px;padding-inline:8px}}
+@media(max-width:480px){.hero h1{font-size:clamp(30px,9vw,36px)}.hero-copy>p{font-size:16px}.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.project-tile{min-height:150px}.project-tile svg,.project-tile .tile-image{height:88px}.project-tile span{font-size:13px}.project-tile small{font-size:10px}}
 @media (prefers-reduced-motion:reduce){.project-tile{transition:none}}
 </style>
 <nav><div class="wrap"><b>Gvantsa Gutishvili</b><a href="#work">Projects</a><a href="#ongoing">Ongoing</a><a href="#methods">Methods</a><a href="#pubs">Publications</a><a href="#contact">Contact</a></div></nav>
@@ -79,15 +82,15 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 <div class="hero-contact">ggutishvili3@gatech.edu · Atlanta, GA · Ph.D. expected December 2027</div>
 </div>
 <div class="project-index" role="navigation" aria-label="Jump to a research project">
-<a class="project-tile" href="#project-martini"><img class="tile-image" src="images/project-martini.webp" alt="" aria-hidden="true"><span>Lipopolysaccharide force fields<small>First author</small></span></a>
-<a class="project-tile" href="#project-laponite"><img class="tile-image" src="images/project-laponite.webp" alt="" aria-hidden="true"><span>Peptides on Laponite clay<small>First author</small></span></a>
-<a class="project-tile" href="#project-review"><img class="tile-image" src="images/project-review.webp" alt="" aria-hidden="true"><span>Outer-membrane review<small>First author</small></span></a>
-<a class="project-tile" href="#project-hap"><img class="tile-image" src="images/project-hap.webp" alt="" aria-hidden="true"><span>Peptide–hydroxyapatite interactions<small>First author</small></span></a>
-<a class="project-tile" href="#project-sun"><img class="tile-image" src="images/project-sun.webp" alt="" aria-hidden="true"><span>Outer-membrane fluidity &amp; mechanics<small class="second-author">Second author · All MD</small></span></a>
-<a class="project-tile" href="#project-sam"><img class="tile-image" src="images/project-sam.webp" alt="" aria-hidden="true"><span>Sam50 lateral-gate dynamics<small class="md-role">All MD runs &amp; analysis</small></span></a>
-<a class="project-tile" href="#project-omv"><img class="tile-image" src="images/project-omv.webp" alt="" aria-hidden="true"><span>Porin–O-antigen interactions<small class="omv-role">All MD-related work</small></span></a>
-<a class="project-tile" href="#project-sans"><img class="tile-image" src="images/project-sans.webp" alt="" aria-hidden="true"><span>Membrane protease structure<small class="md-role">MDFF of SANS model</small></span></a>
-<a class="project-tile" href="#project-scap"><img class="tile-image" src="images/project-p-loop.webp" alt="" aria-hidden="true"><span>P-loop protein dynamics<small class="project-stage">In progress</small></span></a>
+<a class="project-tile" href="#project-martini"><img class="tile-image" src="images/project-martini.webp" alt="" aria-hidden="true"><span>Lipopolysaccharide force fields<small class="published">Peer-reviewed · First author</small></span></a>
+<a class="project-tile" href="#project-laponite"><img class="tile-image" src="images/project-laponite.webp" alt="" aria-hidden="true"><span>Peptides on Laponite clay<small class="preparation">In preparation · First author</small></span></a>
+<a class="project-tile" href="#project-review"><img class="tile-image" src="images/project-review.webp" alt="" aria-hidden="true"><span>Outer-membrane review<small class="published">Peer-reviewed · First author</small></span></a>
+<a class="project-tile" href="#project-hap"><img class="tile-image" src="images/project-hap.webp" alt="" aria-hidden="true"><span>Peptide–hydroxyapatite interactions<small class="preparation">In preparation · First author</small></span></a>
+<a class="project-tile" href="#project-sun"><img class="tile-image" src="images/project-sun.webp" alt="" aria-hidden="true"><span>Outer-membrane fluidity &amp; mechanics<small class="preprint">Preprint · Second author · All MD</small></span></a>
+<a class="project-tile" href="#project-sam"><img class="tile-image" src="images/project-sam.webp" alt="" aria-hidden="true"><span>Sam50 lateral-gate dynamics<small class="published">Peer-reviewed · All MD</small></span></a>
+<a class="project-tile" href="#project-omv"><img class="tile-image" src="images/project-omv.webp" alt="" aria-hidden="true"><span>Porin–O-antigen interactions<small class="preprint">Preprint · All MD</small></span></a>
+<a class="project-tile" href="#project-sans"><img class="tile-image" src="images/project-sans.webp" alt="" aria-hidden="true"><span>Membrane protease structure<small class="published">Peer-reviewed · MDFF</small></span></a>
+<a class="project-tile" href="#project-scap"><img class="tile-image" src="images/project-p-loop.webp" alt="" aria-hidden="true"><span>P-loop protein dynamics<small class="preparation">In preparation</small></span></a>
 </div></div></header>
 
 <style>
@@ -222,9 +225,9 @@ document.querySelectorAll('.movies figure').forEach(fig=>{
 });
 
 const now=[
- ['laponite',"Peptides on Laponite","How Laponite surfaces capture and release short peptides in a prebiotic setting.","First author","laponite"],
- ['ff',"Force fields for clay–water interfaces","Which water and ion models best describe clay surfaces.","First author","ff"],
- ['hap',"Peptides on hydroxyapatite","How mineral surfaces shape an ancient phosphate-binding peptide motif.","First author","hap"],
+ ['laponite',"Peptides on Laponite","How Laponite surfaces capture and release short peptides in a prebiotic setting.","In preparation · First author","laponite"],
+ ['ff',"Force fields for clay–water interfaces","Which water and ion models best describe clay surfaces.","In preparation · First author","ff"],
+ ['hap',"Peptides on hydroxyapatite","How mineral surfaces shape an ancient phosphate-binding peptide motif.","In preparation · First author","hap"],
  ['ml',"Machine-learning-guided sampling","Using learned state models to steer simulations toward rare conformations.","In design","ml"],
  ['luis',"P-loop protein designs","How designed P-loop proteins move and bind nucleotides.","In progress","luis"],
  ['scap',"Long P-loop proteins","How a longer protein context reshapes the P-loop.","In progress","scap"]
