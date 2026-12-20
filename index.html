@@ -53,6 +53,10 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .project-tile .tile-image{width:min(100%,150px);height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:12px;background:transparent}
 .project-tile span{font-size:clamp(13px,1vw,17px);font-weight:800;line-height:1.2}
 .project-tile small{display:block;width:max-content;max-width:100%;margin:7px auto 0;padding:3px 8px;border-radius:999px;background:#1e1b2e;color:#fff;font-size:11px;font-weight:800;line-height:1.25}
+.project-tile small.second-author{background:#2f5a9e}
+.project-tile small.md-role{background:#0c5454}
+.project-tile small.omv-role{background:#4a5a9a}
+.project-tile small.project-stage{background:#872c3f}
 .hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .hero-links a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;background:#fff;color:#1e1b2e;font-weight:800;text-decoration:none}
 .hero-links a.alt{background:transparent;color:#fff;border:1.5px solid #8c85b0}
@@ -78,13 +82,13 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 </div>
 <div class="project-index" role="navigation" aria-label="Jump to a research project">
 <a class="project-tile" href="#project-martini"><img class="tile-image" src="images/project-martini.webp" alt="" aria-hidden="true"><span>LPS force field<small>First author</small></span></a>
-<a class="project-tile" href="#project-sun"><img class="tile-image" src="images/project-sun.webp" alt="" aria-hidden="true"><span>Membrane packing<small>Second author · All MD</small></span></a>
-<a class="project-tile" href="#project-sam"><img class="tile-image" src="images/project-sam.webp" alt="" aria-hidden="true"><span>β-barrel gate<small>All MD runs &amp; analysis</small></span></a>
-<a class="project-tile" href="#project-omv"><img class="tile-image" src="images/project-omv.webp" alt="" aria-hidden="true"><span>O-antigen shield<small>All MD-related work</small></span></a>
+<a class="project-tile" href="#project-sun"><img class="tile-image" src="images/project-sun.webp" alt="" aria-hidden="true"><span>Membrane packing<small class="second-author">Second author · All MD</small></span></a>
+<a class="project-tile" href="#project-sam"><img class="tile-image" src="images/project-sam.webp" alt="" aria-hidden="true"><span>β-barrel gate<small class="md-role">All MD runs &amp; analysis</small></span></a>
+<a class="project-tile" href="#project-omv"><img class="tile-image" src="images/project-omv.webp" alt="" aria-hidden="true"><span>O-antigen shield<small class="omv-role">All MD-related work</small></span></a>
 <a class="project-tile" href="#project-laponite"><img class="tile-image" src="images/project-laponite.webp" alt="" aria-hidden="true"><span>Peptides on Laponite<small>First author</small></span></a>
 <a class="project-tile" href="#project-review"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M24 13h38l15 15v55H24z" fill="#fff" stroke="#3c5a78" stroke-width="4" stroke-linejoin="round"/><path d="M62 13v16h15" fill="none" stroke="#3c5a78" stroke-width="4"/><path d="M33 42h34M33 51h34M33 60h24" stroke="#7fb0cc" stroke-width="4" stroke-linecap="round"/><path d="M35 74c8-9 13-9 20 0s12 9 18 0" fill="none" stroke="#c65f78" stroke-width="4" stroke-linecap="round"/><circle cx="45" cy="72" r="4" fill="#e08aa0"/><circle cx="62" cy="74" r="4" fill="#c9b44a"/></svg><span>Outer membrane review<small>First author</small></span></a>
 <a class="project-tile" href="#project-hap"><img class="tile-image" src="images/project-hap.webp" alt="" aria-hidden="true"><span>Hydroxyapatite<small>First author</small></span></a>
-<a class="project-tile" href="#project-scap"><img class="tile-image" src="images/project-p-loop.webp" alt="" aria-hidden="true"><span>P-loop proteins</span></a>
+<a class="project-tile" href="#project-scap"><img class="tile-image" src="images/project-p-loop.webp" alt="" aria-hidden="true"><span>P-loop proteins<small class="project-stage">Beginning of project</small></span></a>
 </div></div></header>
 
 <style>
