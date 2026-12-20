@@ -30,15 +30,15 @@ nav .wrap{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding:12
 nav b{font-family:Outfit,sans-serif;font-weight:600;color:#fff;margin-right:auto;font-size:20px}
 nav a{color:#d9d4ef;text-decoration:none;font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
-.hero{background:#1e1b2e;color:#f1eff8;padding:clamp(38px,5vw,68px) max(5vw,16px) clamp(42px,5vw,68px)}
-.hero .wrap{max-width:1500px;margin:0 auto}
-.hero-layout{display:flex;flex-direction:column;align-items:center;gap:36px;text-align:center}
-.hero-copy{width:100%;max-width:1080px}
+.hero{background:#1e1b2e;color:#f1eff8;padding:32px max(5vw,16px) 38px}
+.hero .wrap{max-width:1120px;margin:0 auto}
+.hero-layout{display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
+.hero-copy{width:100%;max-width:900px}
 .hero-kicker{font-size:16px;font-weight:800;color:#c7c1e0;margin:0 0 16px}
-.hero h1{font-size:clamp(42px,5.2vw,72px);color:#fff;max-width:24ch;margin:0 auto}
+.hero h1{font-size:clamp(34px,4.2vw,58px);color:#fff;max-width:22ch;margin:0 auto}
 .hero-copy>p{max-width:68ch;font-size:18px;color:#d9d4ef;margin:18px auto 0}
-.project-index{display:grid;width:100%;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px}
-.project-tile{min-height:210px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:8px;padding:14px 8px;border-radius:20px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.project-index{display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.project-tile{min-height:150px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:5px;padding:8px 12px;border-radius:16px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
 .project-tile:nth-child(2){background:#eaf4fb}
 .project-tile:nth-child(3){background:#e4f8f6}
 .project-tile:nth-child(4){background:#f0effb}
@@ -47,9 +47,9 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .project-tile:nth-child(7){background:#edf3fd}
 .project-tile:hover{transform:translateY(-5px);box-shadow:0 12px 26px #09071455}
 .project-tile:focus-visible{outline:3px solid #ff85c1;outline-offset:4px}
-.project-tile svg{width:min(100%,150px);height:118px;overflow:hidden}
-.project-tile .tile-image{width:min(100%,150px);height:118px;object-fit:contain;border-radius:10px;background:transparent}
-.project-tile .tile-video{width:min(100%,150px);height:118px;object-fit:cover;border-radius:10px;background:#fff}
+.project-tile svg{width:min(100%,210px);height:82px;overflow:hidden}
+.project-tile .tile-image{width:min(100%,210px);height:82px;object-fit:contain;border-radius:8px;background:transparent}
+.project-tile .tile-video{width:min(100%,210px);height:82px;object-fit:cover;border-radius:8px;background:#fff}
 .project-tile span{font-size:clamp(13px,1vw,17px);font-weight:800;line-height:1.2}
 .project-tile small{display:block;width:max-content;max-width:100%;margin:5px auto 0;padding:2px 7px;border-radius:999px;background:#1e1b2e;color:#fff;font-size:10px;font-weight:800;line-height:1.25}
 .project-tile small.second-author{background:#2f5a9e}
@@ -65,9 +65,9 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .hero-links a.alt{background:transparent;color:#fff;border:1.5px solid #8c85b0}
 .hero-links a:focus-visible{outline:3px solid #ff85c1;outline-offset:3px}
 .hero-contact{margin-top:14px;font-size:14px;color:#b8b2d6}
-@media(max-width:1250px){.project-index{grid-template-columns:repeat(9,138px);gap:10px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory}.project-tile{min-height:210px;scroll-snap-align:start}.project-tile svg,.project-tile .tile-image,.project-tile .tile-video{height:118px}.project-tile span{font-size:15px}}
-@media(max-width:760px){.project-index{grid-template-columns:repeat(9,138px)}.project-tile{min-height:210px;padding-inline:8px}}
-@media(max-width:480px){.hero h1{font-size:clamp(32px,9vw,42px)}.hero-copy>p{font-size:16px}.project-index{grid-template-columns:repeat(9,128px);gap:8px}.project-tile{min-height:200px}.project-tile svg,.project-tile .tile-image,.project-tile .tile-video{height:105px}.project-tile span{font-size:13px}.project-tile small{font-size:10px}}
+@media(max-width:1250px){.project-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.project-tile{min-height:148px}.project-tile svg,.project-tile .tile-image,.project-tile .tile-video{height:82px}.project-tile span{font-size:14px}}
+@media(max-width:760px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr))}.project-tile{min-height:145px;padding-inline:8px}}
+@media(max-width:480px){.hero h1{font-size:clamp(30px,9vw,36px)}.hero-copy>p{font-size:16px}.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.project-tile{min-height:138px}.project-tile svg,.project-tile .tile-image,.project-tile .tile-video{height:72px}.project-tile span{font-size:12px}.project-tile small{font-size:9px}}
 @media (prefers-reduced-motion:reduce){.project-tile{transition:none}}
 </style>
 <nav><div class="wrap"><b>Gvantsa Gutishvili</b><a href="#work">Projects</a><a href="#ongoing">Ongoing</a><a href="#methods">Methods</a><a href="#pubs">Publications</a><a href="#contact">Contact</a></div></nav>
@@ -209,12 +209,12 @@ const vars=p=>`--t:${p.t};--k:${p.k}`;
 /* Movies: drop the files into a "movies" folder next to this page. A player shows up only once its file is there. */
 const done=[
  {id:'martini',p:'martini',t:"A transferable Martini 3 force field for lipopolysaccharides",tags:["Coarse-grained MD","Force fields"],role:"<b>First author.</b> Built and validated the parameterization workflow and all simulations.",d:"Coarse-grained models of five bacterial lipopolysaccharides assembled from 57 disaccharide building blocks, checked against all-atom outer membranes.",image:"images/project-martini.webp",alt:"All-atom and coarse-grained renderings of an LPS membrane.",credit:"Adapted from Fig. 1 of Gutishvili et al., J. Phys. Chem. B (2026), CC BY 4.0.",m:"J. Phys. Chem. B, 2026",u:"https://doi.org/10.1021/acs.jpcb.6c00050",pdf:"papers/Gutishvili_2026_JPCB_Martini3_LPS.pdf",mv:[]},
- {id:'sun',p:'sun',t:"Tuning outer membrane fluidity and mechanics",tags:["All-atom MD","Membranes"],role:"<b>Equal-contribution author.</b> Ran and analysed the all-atom simulations of wild-type and core-truncated LPS membranes.",d:"Simulations showed that truncating the LPS core removes hydrogen bonds and cation bridges, loosens hexagonal packing and speeds up neighbour exchange.",image:"images/project-sun.webp",alt:"Molecular dynamics rendering of LPS molecules and ions.",credit:"Molecular dynamics render supplied for this portfolio.",m:"bioRxiv preprint, 2026",u:"https://doi.org/10.64898/2026.09.17.752130",pdf:"papers/Sun_2026_bioRxiv_OM_fluidity.pdf",
-  mv:[{f:"movies/waaF-diffusion.mp4",c:"LPS diffusion in the ΔwaaF outer membrane"}],cr:"Movie supplied for the portfolio"},
- {id:'sam',p:'sam',t:"How darobactin A blocks the mitochondrial SAM complex",tags:["All-atom MD","MDFF","Cryo-EM"],role:"<b>MD and MDFF.</b> 60 µs of simulations of the Sam50 lateral gate, and flexible fitting to place darobactin A in the cryo-EM map.",d:"With Susan K. Buchanan's lab at the NIH. Simulations captured a zipped, closed lateral gate and membrane thinning next to it.",image:"images/project-sam.webp",alt:"Molecular rendering of a β-barrel gate fitted with darobactin in the cryo-EM density.",credit:"Molecular rendering supplied for this portfolio.",m:"Nature Communications, 2025",u:"https://doi.org/10.1038/s41467-025-66417-0",pdf:"papers/Diederichs_2025_NatCommun_SAM_darobactin.pdf",
-  mv:[{f:"movies/sam-lateral-gate.mp4",c:"Sam50 lateral-gate dynamics in the membrane"}],cr:"Movie supplied for the portfolio"},
+ {id:'sun',p:'sun',t:"Tuning outer membrane fluidity and mechanics",tags:["All-atom MD","Membranes"],role:"<b>Equal-contribution author.</b> Ran and analysed the all-atom simulations of wild-type and core-truncated LPS membranes.",d:"Simulations showed that truncating the LPS core removes hydrogen bonds and cation bridges, loosens hexagonal packing and speeds up neighbour exchange.",image:"images/project-sun.webp",alt:"Molecular dynamics rendering of LPS molecules and ions.", credit:"Made by Gvantsa Gutishvili.",m:"bioRxiv preprint, 2026",u:"https://doi.org/10.64898/2026.09.17.752130",pdf:"papers/Sun_2026_bioRxiv_OM_fluidity.pdf",
+  mv:[{f:"movies/waaF-diffusion.mp4",c:"LPS diffusion in the ΔwaaF outer membrane"}],cr:"Made by Gvantsa Gutishvili"},
+ {id:'sam',p:'sam',t:"How darobactin A blocks the mitochondrial SAM complex",tags:["All-atom MD","MDFF","Cryo-EM"],role:"<b>MD and MDFF.</b> 60 µs of simulations of the Sam50 lateral gate, and flexible fitting to place darobactin A in the cryo-EM map.",d:"With Susan K. Buchanan's lab at the NIH. Simulations captured a zipped, closed lateral gate and membrane thinning next to it.",image:"images/project-sam.webp",alt:"Molecular rendering of a β-barrel gate fitted with darobactin in the cryo-EM density.", credit:"Made by Gvantsa Gutishvili.",m:"Nature Communications, 2025",u:"https://doi.org/10.1038/s41467-025-66417-0",pdf:"papers/Diederichs_2025_NatCommun_SAM_darobactin.pdf",
+  mv:[{f:"movies/sam-lateral-gate.mp4",c:"Sam50 lateral-gate dynamics in the membrane"}],cr:"Made by Gvantsa Gutishvili"},
  {id:'review',p:'review',t:"Illuminating the Gram-negative outer membrane",tags:["First-author review"],role:"<b>First author.</b> Wrote the review and made its simulation renderings.",d:"What molecular dynamics has revealed about the bacterial outer membrane, its proteins, transport and β-barrel insertion.",image:"images/project-review.webp",alt:"Illustration of the Gram-negative outer membrane and peptidoglycan.",credit:"Figure 2, Gutishvili, Yang & Gumbart, Curr. Opin. Struct. Biol. (2024).",m:"Curr. Opin. Struct. Biol., 2024",u:"https://doi.org/10.1016/j.sbi.2024.102828",mv:[]},
- {id:'sans',p:'sans',t:"Lipid-dependent oligomerization of a membrane protease",tags:["MDFF","SANS"],role:"<b>Molecular dynamics flexible fitting.</b> Fitted an AlphaFold2 model into the SANS density.",d:"The fitted model folds the protease's acidic loop against the membrane and matches the neutron scattering data better than the crystal structure.",image:"images/project-sans.webp",alt:"Multiple molecular models fitted into the SANS density mesh.",credit:"Molecular dynamics flexible-fitting figure supplied for this portfolio.",m:"Biophysical Journal, 2024",u:"https://doi.org/10.1016/j.bpj.2024.05.029",mv:[]},
+ {id:'sans',p:'sans',t:"Lipid-dependent oligomerization of a membrane protease",tags:["MDFF","SANS"],role:"<b>Molecular dynamics flexible fitting.</b> Fitted an AlphaFold2 model into the SANS density.",d:"The fitted model folds the protease's acidic loop against the membrane and matches the neutron scattering data better than the crystal structure.",image:"images/project-sans.webp",alt:"Multiple molecular models fitted into the SANS density mesh.", credit:"Made by Gvantsa Gutishvili.",m:"Biophysical Journal, 2024",u:"https://doi.org/10.1016/j.bpj.2024.05.029",mv:[]},
  {id:'omv',p:'omv',t:"Antibodies, sugar chains and Salmonella",tags:["All-atom MD","Immunology"],role:"<b>All-atom MD.</b> Simulated porins in Salmonella outer membranes with 0, 1 or 6–11 O-antigen repeats.",d:"Long O-antigen chains hide the monomeric porin OmpA from antibodies, while the trimeric OmpD stays visible, within a vaccine study on outer-membrane vesicles.",image:"images/project-omv.webp",alt:"Molecular dynamics renderings of Salmonella outer-membrane vesicle porins within O-antigen.",credit:"Adapted from Fig. 1C–D of Alshayea et al., bioRxiv (2024), CC BY-NC 4.0.",m:"bioRxiv preprint, 2024",u:"https://doi.org/10.1101/2024.07.03.601871",pdf:"papers/Alshayea_2024_bioRxiv_Salmonella_OMV.pdf",mv:[{f:"movies/ompd-lateral.mp4",c:"OmpD lateral dynamics in the membrane"}]}
 ];
 document.getElementById('done').innerHTML=done.map(x=>{const p=P[x.p];return `<article class="card" id="project-${esc(x.id)}" style="${vars(p)}"><div class="cb"><div>${x.tags.map((t,j)=>`<span class="tag" style="--t:${p.c[j%p.c.length]}">${esc(t)}</span>`).join('')}</div><h3>${esc(x.t)}</h3><p class="role">${x.role}</p><p>${esc(x.d)}</p>${x.image?`<figure class="project-media"><img src="${esc(x.image)}" alt="${esc(x.alt)}" loading="lazy"><figcaption><a href="${esc(x.u)}">Figure credit: ${esc(x.credit)}</a></figcaption></figure>`:''}${x.mv.length?`<div class="movies">${x.mv.map(v=>`<figure><video muted loop playsinline controls preload="metadata"><source src="${esc(v.f)}" type="video/mp4"></video><figcaption>${esc(v.c)}</figcaption></figure>`).join('')}</div>`:''}<div class="meta">${esc(x.m)}${x.cr?`<span class="cr" hidden> · ${esc(x.cr)}</span>`:''}</div><div class="acts"><a class="go" href="${esc(x.u)}">Read the paper →</a>${x.pdf?`<a class="pdf" href="${esc(x.pdf)}">PDF</a>`:''}</div></div></article>`}).join('');
