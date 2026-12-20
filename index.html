@@ -31,14 +31,15 @@ nav b{font-family:Outfit,sans-serif;font-weight:600;color:#fff;margin-right:auto
 nav a{color:#d9d4ef;text-decoration:none;font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .hero{background:#1e1b2e;color:#f1eff8;padding:24px max(5vw,16px) 32px}
-.hero .wrap{max-width:1120px;margin:0 auto}
+.hero .wrap{max-width:1240px;margin:0 auto}
 .hero-layout{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
-.hero-copy{width:100%;max-width:900px}
+.hero-copy{width:100%;max-width:1240px}
 .hero-kicker{font-size:15px;font-weight:800;color:#c7c1e0;margin:0 0 8px}
-.hero h1{font-size:clamp(34px,4.2vw,58px);color:#fff;max-width:20ch;margin:0 auto}
+.hero h1{font-size:clamp(34px,3.8vw,52px);color:#fff;max-width:none;width:100%;margin:0 auto}
+.hero h1 span{display:block}
 .hero-copy>p{max-width:68ch;font-size:17px;color:#d9d4ef;margin:12px auto 0}
 .project-index{display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.project-tile{min-height:150px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:5px;padding:8px 12px;border-radius:16px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.project-tile{min-height:138px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:4px;padding:7px 10px;border-radius:16px;background:#f0effb;color:#1e1b2e;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
 .project-tile:nth-child(2){background:#eaf4fb}
 .project-tile:nth-child(3){background:#e4f8f6}
 .project-tile:nth-child(4){background:#f0effb}
@@ -47,11 +48,11 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .project-tile:nth-child(7){background:#edf3fd}
 .project-tile:hover{transform:translateY(-5px);box-shadow:0 12px 26px #09071455}
 .project-tile:focus-visible{outline:3px solid #ff85c1;outline-offset:4px}
-.project-tile svg{width:min(100%,210px);height:82px;overflow:hidden}
-.project-tile .tile-image{width:min(100%,210px);height:82px;object-fit:contain;border-radius:8px;background:transparent}
-.project-tile .tile-video{width:min(100%,210px);height:82px;object-fit:cover;border-radius:8px;background:#fff}
-.project-tile span{font-size:clamp(13px,1vw,17px);font-weight:800;line-height:1.2}
-.project-tile small{display:block;width:max-content;max-width:100%;margin:5px auto 0;padding:2px 7px;border-radius:999px;background:#1e1b2e;color:#fff;font-size:10px;font-weight:800;line-height:1.25}
+.project-tile svg{width:min(100%,290px);height:82px;overflow:hidden}
+.project-tile .tile-image{width:min(100%,290px);height:82px;object-fit:cover;border-radius:8px;background:transparent}
+.project-tile .tile-video{width:min(100%,290px);height:82px;object-fit:cover;border-radius:8px;background:#fff}
+.project-tile span{display:block;align-self:stretch;min-width:0;font-size:clamp(13px,1vw,17px);font-weight:800;line-height:1.2;overflow-wrap:anywhere}
+.project-tile small{display:block;width:max-content;max-width:100%;margin:5px auto 0;padding:2px 7px;border-radius:999px;background:#1e1b2e;color:#fff;font-size:10px;font-weight:800;line-height:1.25;white-space:normal;overflow-wrap:anywhere}
 .project-tile small.second-author{background:#2f5a9e}
 .project-tile small.md-role{background:#0c5454}
 .project-tile small.omv-role{background:#4a5a9a}
@@ -74,7 +75,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 <header class="hero"><div class="wrap hero-layout">
 <div class="hero-copy">
 <p class="hero-kicker">Ph.D. research · Georgia Tech</p>
-<h1>Molecular dynamics across<br>membranes, proteins &amp; minerals</h1>
+<h1><span>Molecular dynamics across</span><span>membranes, proteins &amp; minerals</span></h1>
 <p>Exploring how molecules organize, interact, and move across biological membranes, and how they interact with mineral surfaces.</p>
 <div class="hero-links">
 <a href="https://scholar.google.com/citations?user=-WXmxfwAAAAJ&hl=en">Google Scholar</a>
