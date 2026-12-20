@@ -30,8 +30,6 @@ nav .wrap{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding:12
 nav b{font-family:Outfit,sans-serif;font-weight:600;color:#fff;margin-right:auto;font-size:20px}
 nav a{color:#d9d4ef;text-decoration:none;font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
-.hero-spectrum{display:flex;height:7px}
-.hero-spectrum i{flex:1}
 .hero{background:#1e1b2e;color:#f1eff8;padding:clamp(42px,6vw,76px) max(5vw,16px) clamp(48px,6vw,76px)}
 .hero .wrap{max-width:1500px;margin:0 auto}
 .hero-layout{display:flex;flex-direction:column;align-items:center;gap:clamp(32px,5vw,58px);text-align:center}
@@ -67,7 +65,6 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.project-tile{transition:none}}
 </style>
 <nav><div class="wrap"><b>Gvantsa Gutishvili</b><a href="#work">Projects</a><a href="#ongoing">Ongoing</a><a href="#methods">Methods</a><a href="#pubs">Publications</a><a href="#contact">Contact</a></div></nav>
-<div class="hero-spectrum" aria-hidden="true"><i style="background:#8f9fd8"></i><i style="background:#3c6cb4"></i><i style="background:#12d0d0"></i><i style="background:#7fb0cc"></i><i style="background:#ff85c1"></i><i style="background:#2a9d8f"></i><i style="background:#85baf7"></i></div>
 <header class="hero"><div class="wrap hero-layout">
 <div class="hero-copy">
 <p class="hero-kicker">Ph.D. research · Georgia Tech</p>
@@ -95,7 +92,6 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;grid-auto-flow:dense}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .card.wide{grid-column:1/-1}
-.strip{display:flex;height:12px}.strip i{flex:1}
 .cb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{font-size:20px}
 .card p{margin:0;color:var(--soft)}
@@ -129,16 +125,15 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 <style>
 #ongoing{background:light-dark(#f6f5fb,#1a1826)}
 .og{display:grid;gap:10px}
-.og div{display:grid;grid-template-columns:8px minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:6px 20px;align-items:center;padding:16px 20px 16px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.og s{align-self:stretch;display:flex;flex-direction:column;text-decoration:none}.og s i{flex:1}
+.og div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:6px 20px;align-items:center;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .og h3{font-size:18px}
 .og p{margin:0;color:var(--soft)}
 .og span{font-size:13px;font-weight:800;color:#1e1b2e;background:var(--t);border-radius:999px;padding:4px 12px;white-space:nowrap}
-@media(max-width:700px){.og div{grid-template-columns:8px minmax(0,1fr)}.og div>*:not(s){grid-column:2}.og span{justify-self:start}}
+@media(max-width:700px){.og div{grid-template-columns:minmax(0,1fr)}.og span{justify-self:start}}
 </style>
 <section class="band" id="ongoing"><div class="wrap">
 <h2>Ongoing work</h2>
-<p class="lede">Current projects, each with its own palette, shown at title level until results are published.</p>
+<p class="lede">Current projects, shown at title level until results are published.</p>
 <div class="og" id="now"></div>
 </div></section>
 
@@ -203,7 +198,6 @@ const P={
  ml:{c:['#6a4c93','#1982c4','#8ac926','#ffca3a','#ff595e'],t:'#c3b1e1',k:'#6a4c93'},
  scap:{c:['#0f4c5c','#5f8f9a','#fb8b24','#e36414','#9a031e'],t:'#fbb26a',k:'#0f4c5c'}
 };
-const seg=c=>c.map(x=>`<i style="background:${x}"></i>`).join('');
 const vars=p=>`--t:${p.t};--k:${p.k}`;
 /* Movies: drop the files into a "movies" folder next to this page. A player shows up only once its file is there. */
 const done=[
@@ -233,7 +227,7 @@ const now=[
  ['luis',"P-loop protein designs","How designed P-loop proteins move and bind nucleotides.","In progress","luis"],
  ['scap',"Long P-loop proteins","How a longer protein context reshapes the P-loop.","In progress","scap"]
 ];
-document.getElementById('now').innerHTML=now.map(([k,t,g,s,id])=>`<div id="project-${esc(id)}" style="${vars(P[k])}"><s>${seg(P[k].c)}</s><h3>${esc(t)}</h3><p>${esc(g)}</p><span>${esc(s)}</span></div>`).join('');
+document.getElementById('now').innerHTML=now.map(([k,t,g,s,id])=>`<div id="project-${esc(id)}" style="${vars(P[k])}"><h3>${esc(t)}</h3><p>${esc(g)}</p><span>${esc(s)}</span></div>`).join('');
 
 const meth=[
  ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, with CHARMM-GUI and custom setups."],
