@@ -243,7 +243,7 @@ document.getElementById('now').innerHTML=now.map(([k,t,g,s,id])=>`<div id="proje
 const meth=[
  ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, using CHARMM-GUI, custom setups and Python scripts."],
  ['laponite',"Parameterize","Develop and benchmark force fields (Martini 3, CHARMM, Amber; water and ion models) against reference data."],
- ['sun',"Learn","Reduce and model the trajectories: tICA, clustering and Markov state models, checked with cross-validation."],
+ ['sun',"Learn","Calculate biologically relevant physical properties from trajectories with custom Python/Tcl scripts or built-in GROMACS tools; apply tICA, clustering and Markov state models with cross-validation."],
  ['sam',"Connect","Compare simulations with cryo-EM and SANS data from experimental collaborators, including flexible fitting."]
 ];
 document.getElementById('meth').innerHTML=meth.map(([k,t,d])=>`<div style="--t:${P[k].c[0]}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
