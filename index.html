@@ -244,7 +244,7 @@ const meth=[
  ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, using CHARMM-GUI, custom setups and Python scripts."],
  ['laponite',"Parameterize","Develop and benchmark force fields (Martini 3, CHARMM, Amber; water and ion models) against reference data."],
  ['sun',"Learn","Calculate biologically relevant physical properties from trajectories with custom Python/Tcl scripts or built-in GROMACS tools; apply tICA, clustering and Markov state models with cross-validation."],
- ['sam',"Connect","Compare simulations with cryo-EM and SANS data from experimental collaborators, including flexible fitting."]
+ ['sam',"Integrate","Relate molecular models to experiments using cryo-EM and SANS data, including flexible fitting and structural comparisons."]
 ];
 document.getElementById('meth').innerHTML=meth.map(([k,t,d])=>`<div style="--t:${P[k].c[0]}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
 document.getElementById('tools').innerHTML=["GROMACS","NAMD","CHARMM-GUI","Martini 3","VMD","Python","PyEMMA","MDTraj","scikit-learn","NumPy / pandas","C++","Bash","Slurm","HPC: NSC, LUNARC, UPPMAX, NCSA Delta, GT PACE"].map(t=>`<span>${esc(t)}</span>`).join('');
