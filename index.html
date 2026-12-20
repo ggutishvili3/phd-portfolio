@@ -241,7 +241,7 @@ const now=[
 document.getElementById('now').innerHTML=now.map(([k,t,g,s,id])=>`<div id="project-${esc(id)}" style="${vars(P[k])}"><h3>${esc(t)}</h3><p>${esc(g)}</p><span>${esc(s)}</span></div>`).join('');
 
 const meth=[
- ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, with CHARMM-GUI and custom setups."],
+ ['martini',"Build","Atomistic and coarse-grained systems: membranes, proteins, peptides and mineral slabs, using CHARMM-GUI, custom setups and Python scripts."],
  ['laponite',"Parameterize","Develop and benchmark force fields (Martini 3, CHARMM, Amber; water and ion models) against reference data."],
  ['sun',"Learn","Reduce and model the trajectories: tICA, clustering and Markov state models, checked with cross-validation."],
  ['sam',"Connect","Compare simulations with cryo-EM and SANS data from experimental collaborators, including flexible fitting."]
